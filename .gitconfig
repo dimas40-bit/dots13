@@ -1,0 +1,6 @@
+[user]
+	name = Dimas Viswanathan
+	email = dimas40-bit@users.noreply.github.com
+[alias]
+	st = status -sb
+	co = checkout
